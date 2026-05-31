@@ -1,0 +1,10 @@
+requests
+beautifulsoup4
+pandas
+matplotlib
+seaborn
+ipywidgets
+playwright
+openpyxl
+jinja2
+python-docx
